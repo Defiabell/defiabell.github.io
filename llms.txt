@@ -23,6 +23,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-02](https://defiabell.github.io/frontier/2026-12-02/): Anthropic 格密码研究引发「密码末日」大讨论，多方评估认为实际威胁有限但理论意义重大
 - [风闻 2026-12-01](https://defiabell.github.io/frontier/2026-12-01/): Anthropic 疑似在格密码（lattice cryptography）领域取得重大突破，引发密码学界震动，官方已否认破解当前加密标准
 - [风闻 2026-11-29](https://defiabell.github.io/frontier/2026-11-29/): Hugging Face 上恶意 GGUF 模型事件曝光，已致约 2400 名用户受害，供应链安全告急
 - [风闻 2026-11-28](https://defiabell.github.io/frontier/2026-11-28/): Yandex 发布 80B/3B-active MoE 基础模型 AliceAI，采用 Kimi Delta Attention 等新机制，Apache 2.0 开源
