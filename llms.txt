@@ -23,6 +23,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-07](https://defiabell.github.io/frontier/2026-12-07/): NeurIPS 2026前瞻：递归Agent、自蒸馏与更快推理成为年度主线，alphaXiv梳理Top 100论文
 - [风闻 2026-12-06](https://defiabell.github.io/frontier/2026-12-06/): OpenAI与Anthropic联合披露发现互联网密码学底层数学弱点，呼吁加速迁移后量子密码标准
 - [风闻 2026-12-05](https://defiabell.github.io/frontier/2026-12-05/): Agent安全与监控：PrismGuard运行时防护、RLVR推理可靠性、reward hacking研究等多项Agent基础设施安全进展集中出现
 - [风闻 2026-12-04](https://defiabell.github.io/frontier/2026-12-04/): 多家科技巨头联合发出紧急声明，呼吁立即迁移至后量子密码体系，AI破解加密威胁引发广泛关注
