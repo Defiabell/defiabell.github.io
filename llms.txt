@@ -23,6 +23,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-09](https://defiabell.github.io/frontier/2026-12-09/): Google Nano Banana 3图像模型发布，支持透明图层与自定义风格，HN热度最高
 - [风闻 2026-12-08](https://defiabell.github.io/frontier/2026-12-08/): Nvidia/Microsoft/OpenAI 联合推出 AI Agent 互操作上下文标准，推动跨平台 Agent 协作
 - [风闻 2026-12-07](https://defiabell.github.io/frontier/2026-12-07/): NeurIPS 2026前瞻：递归Agent、自蒸馏与更快推理成为年度主线，alphaXiv梳理Top 100论文
 - [风闻 2026-12-06](https://defiabell.github.io/frontier/2026-12-06/): OpenAI与Anthropic联合披露发现互联网密码学底层数学弱点，呼吁加速迁移后量子密码标准
