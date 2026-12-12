@@ -23,6 +23,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-12](https://defiabell.github.io/frontier/2026-12-12/): OpenAI 发布 GPT-6.3 Astra，原生支持音视频输入，推理成本仅为 Claude Fable 5.2 的十分之一
 - [风闻 2026-12-11](https://defiabell.github.io/frontier/2026-12-11/): MixLoop、AuthorityKV、MoE路由可预测性等论文推进LLM推理服务与KV缓存安全的前沿研究
 - [风闻 2026-12-10](https://defiabell.github.io/frontier/2026-12-10/): RSI-Exam、QScientist、AgentBlackBox等多篇论文聚焦Agent自我改进、量化服务与调试，推进LLM基础设施前沿
 - [风闻 2026-12-09](https://defiabell.github.io/frontier/2026-12-09/): Google Nano Banana 3图像模型发布，支持透明图层与自定义风格，HN热度最高
