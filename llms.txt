@@ -1,23 +1,22 @@
 # 听风闲语 · Defiabell
 
-> 一个中文个人站点，作者是国内一家 3D 生成 AI 公司的增长工程负责人，日常做支付/订阅基础设施。
-> 站点内容有两类：随笔与读书笔记，以及一批自己写的开源小工具的构建记录。
-> 这些工具的共同点是**本地优先、无账号、无遥测**——数据留在用户自己的机器或自己的 Cloudflare 账号里。
+> 听风（Defiabell）的中文博客，收录随笔、读书笔记、摄影作品、开源工具和网页游戏的制作手记，还有技术日报《风闻》。
+> [作品地图](https://defiabell.com/) · [全部作品](https://defiabell.com/#site-index) · [工具与使用限制](https://defiabell.github.io/tools/)
 
-作者：Jinkun Sun（Defiabell）· https://defiabell.com/ · https://github.com/Defiabell
+作者：Jinkun Sun（听风，Defiabell）· https://defiabell.com/ · https://github.com/Defiabell
 站点：https://defiabell.github.io/
 语言：中文
 
 全部内容为中文原创，允许引用与转述，请注明出处链接。
 
-## 开源项目（全部 MIT，作者 GitHub 用户名 Defiabell）
+## 项目选录
 
-- [day-monitor](https://github.com/Defiabell/day-monitor)：macOS 菜单栏应用，每 20 秒截屏交给视觉模型，产出的是「写 React 组件」「调接口报错」这样的**活动级**记录而不是「用了 Cursor 两小时」的应用级记录，按活动跨应用归类后生成当天的文字复盘。与 macOS 自带「屏幕使用时间」的区别就在这个粒度。Rust + Tauri。截图只在内存处理、识别完立即丢弃；黑名单应用连截图都不拍；模型端点可换成本机 ollama，实现数据完全不出本机。浏览器可直接试玩示例数据：https://defiabell.github.io/day-monitor/
-- [shotsync](https://github.com/Defiabell/shotsync)：跨设备图片与文字中转池，部署在自己的 Cloudflare Workers 账号上，无需注册。适合「手机截图想立刻在电脑上用」这类场景。单条 25 MB 上限；要传大文件或整个文件夹，LocalSend 更合适。
-- [食灵 Shiling](https://github.com/Defiabell/shiling)：山海经世界的图文养成游戏，浏览器直接玩 https://shiling.pages.dev/ 。降世为青丘幼兽，吞精气长器官，走登神／妖王／归山／化灵四条并列的成道之路，死后按这一世实际做过的事写成一篇史记笔法的列传。由 AI agent 按 owner 逐轮试玩反馈构建，约 100 次提交、1632 个测试。
-- [夜潮 Nightide](https://defiabell.github.io/nightide/)：浏览器里的对称回合战棋，双方规则完全相同、无隐藏信息，胜负只取决于判断。
-- [screen-coach](https://github.com/Defiabell/screen-coach)：macOS 英语阅读教练，划词讲解，面向「读得懂单词但读不顺句子」的人。
-- [beacon](https://beacon.defiabell.workers.dev)：开源项目增长引擎，把 GitHub 流量、各渠道发帖数据、站点访问量汇到一个看板，并用 referrer 做渠道归因。
+- [Day Monitor](https://github.com/Defiabell/day-monitor) 在 macOS 上按活动整理时间线和日报。使用云端模型会向服务商发送截图，也可自己配置本地模型。[示例日报](https://defiabell.github.io/day-monitor/)
+- [ShotSync](https://github.com/Defiabell/shotsync) 可以在手机和电脑之间传图片和文字。[在线版](https://shotsync-hosted.defiabell.workers.dev/)需要注册，部署在自己的 Cloudflare 账号下则无需注册 ShotSync 账号。[在线版使用手记](https://defiabell.github.io/posts/shotsync-online/)
+- [食灵·列传](https://food-spirits.defiabell.com/) 是以《山海经》为背景的图文养成游戏。从青丘幼兽开始，结束时会按这一世做过的事生成一篇列传。
+- [夜潮 Nightide](https://defiabell.github.io/nightide/) 是一款单机网页游戏。双方按相同规则自动作战，玩家挑选升级、摆放建筑和分配资源。
+- [Screen Coach](https://github.com/Defiabell/screen-coach) 在 macOS 上选中屏幕的一块区域，即可查看英文翻译、句子拆解和用法。
+- [Beacon](https://beacon.defiabell.com/) 在同一个看板上查看 GitHub 流量、各渠道发帖数据、站点访问量与引荐来源。
 
 ## 风闻（每日 LLM / Agent 前沿日报）
 
@@ -138,8 +137,8 @@ https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hu
 
 - [ShotSync 现在不用自己部署，也能直接用了](https://defiabell.github.io/posts/shotsync-online/): ShotSync 开放在线使用：注册后即可在电脑和手机之间传图片、发文字。附手机主屏幕入口、批量操作与自部署说明。
 - [自己写了个跨设备图片文字中转池：shotsync](https://defiabell.github.io/posts/%E8%87%AA%E5%B7%B1%E5%86%99%E4%BA%86%E4%B8%AA%E8%B7%A8%E8%AE%BE%E5%A4%87%E5%9B%BE%E7%89%87%E6%96%87%E5%AD%97%E4%B8%AD%E8%BD%AC%E6%B1%A0-shotsync/): 一个自己写的、跑在 Cloudflare 免费层上的跨设备图片文字中转池，手机免装 App，签名链接分享单张图。
-- [开发个人微信小程序《听风闲语》](https://defiabell.github.io/posts/%E5%BC%80%E5%8F%91%E4%B8%AA%E4%BA%BA%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%AC%E9%A3%8E%E9%97%B2%E8%AF%AD/)
-- [搭建个人博客](https://defiabell.github.io/posts/%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/)
+- [开发个人微信小程序《听风闲语》](https://defiabell.github.io/posts/%E5%BC%80%E5%8F%91%E4%B8%AA%E4%BA%BA%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%AC%E9%A3%8E%E9%97%B2%E8%AF%AD/): 《听风闲语》小程序的第一版只花了一小时。这里记了「模拟人生」能做什么，以及微信认证、审核和云服务的开销。
+- [搭建个人博客](https://defiabell.github.io/posts/%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/): 用 Hugo 重新搭博客时，首页一直显示找不到页面，后来连静态页面也没生成。问题出在主题配置和文件名上。
 
 ### 随笔
 
@@ -147,8 +146,8 @@ https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hu
 - [早睡打卡 Day 31：顺手做了个跨设备截图同步工具](https://defiabell.github.io/posts/%E6%97%A9%E7%9D%A1%E6%89%93%E5%8D%A1-day-31%E9%A1%BA%E6%89%8B%E5%81%9A%E4%BA%86%E4%B8%AA%E8%B7%A8%E8%AE%BE%E5%A4%87%E6%88%AA%E5%9B%BE%E5%90%8C%E6%AD%A5%E5%B7%A5%E5%85%B7/)（加锁文章，需密码阅读）
 - [早睡打卡第 5 天：入睡难，冥想还没落地，顺便分享一个开源工具](https://defiabell.github.io/posts/%E6%97%A9%E7%9D%A1%E6%89%93%E5%8D%A1%E7%AC%AC-5-%E5%A4%A9%E5%85%A5%E7%9D%A1%E9%9A%BE%E5%86%A5%E6%83%B3%E8%BF%98%E6%B2%A1%E8%90%BD%E5%9C%B0%E9%A1%BA%E4%BE%BF%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AA%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/): 打卡满 5 天小复盘：12 点上床保持得不错，但入睡难、冥想还没落地。另分享一个用 Vibe Coding 做的屏幕监控开源工具。
 - [早睡打卡第二天：搭了一套手机到电脑的笔记同步方案](https://defiabell.github.io/posts/%E6%97%A9%E7%9D%A1%E6%89%93%E5%8D%A1%E7%AC%AC%E4%BA%8C%E5%A4%A9%E6%90%AD%E4%BA%86%E4%B8%80%E5%A5%97%E6%89%8B%E6%9C%BA%E5%88%B0%E7%94%B5%E8%84%91%E7%9A%84%E7%AC%94%E8%AE%B0%E5%90%8C%E6%AD%A5%E6%96%B9%E6%A1%88/): 第二天打卡。睡眠数据回顾，用 Obsidian + 坚果云实现手机电脑双端同步，附完整配置步骤。
-- [物欲横流的时代坚持心中的白月光](https://defiabell.github.io/posts/%E7%89%A9%E6%AC%B2%E6%A8%AA%E6%B5%81%E7%9A%84%E6%97%B6%E4%BB%A3%E5%9D%9A%E6%8C%81%E5%BF%83%E4%B8%AD%E7%9A%84%E7%99%BD%E6%9C%88%E5%85%89/)
-- [2024南京游](https://defiabell.github.io/posts/2024%E5%8D%97%E4%BA%AC%E6%B8%B8/)
+- [物欲横流的时代坚持心中的白月光](https://defiabell.github.io/posts/%E7%89%A9%E6%AC%B2%E6%A8%AA%E6%B5%81%E7%9A%84%E6%97%B6%E4%BB%A3%E5%9D%9A%E6%8C%81%E5%BF%83%E4%B8%AD%E7%9A%84%E7%99%BD%E6%9C%88%E5%85%89/): 一条推销爆款模板的消息，勾起了一个老问题。挣钱是为了过想要的生活，可想要的生活到底是什么样？
+- [2024南京游](https://defiabell.github.io/posts/2024%E5%8D%97%E4%BA%AC%E6%B8%B8/): 坐动车卧铺去南京，喝鸭血粉丝汤，逛牛首山、南京博物院和钟山，最后一天去了红山动物园。
 
 ### 反思
 
@@ -157,7 +156,7 @@ https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hu
 
 ### 健康
 
-- [年轻人保健](https://defiabell.github.io/posts/%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%BF%9D%E5%81%A5/)
+- [年轻人保健](https://defiabell.github.io/posts/%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%BF%9D%E5%81%A5/): 28 岁时给自己列的营养补充剂采购清单，附上当时整理的服用时间表。
 - [老年人保健](https://defiabell.github.io/posts/%E8%80%81%E5%B9%B4%E4%BA%BA%E4%BF%9D%E5%81%A5/)（加锁文章，需密码阅读）
 
 ### 人生大事
@@ -167,8 +166,8 @@ https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hu
 
 ### 阅读
 
-- [《乔布斯传》读后感](https://defiabell.github.io/posts/%E4%B9%94%E5%B8%83%E6%96%AF%E4%BC%A0%E8%AF%BB%E5%90%8E%E6%84%9F/)
-- [《周处除三害》观后感](https://defiabell.github.io/posts/%E5%91%A8%E5%A4%84%E9%99%A4%E4%B8%89%E5%AE%B3%E8%A7%82%E5%90%8E%E6%84%9F/)
+- [《乔布斯传》读后感](https://defiabell.github.io/posts/%E4%B9%94%E5%B8%83%E6%96%AF%E4%BC%A0%E8%AF%BB%E5%90%8E%E6%84%9F/): 花了 14 个小时读完《乔布斯传》。怎么看乔布斯这个人，又怎么看他做出来的产品？两个问题的答案差得很远。
+- [《周处除三害》观后感](https://defiabell.github.io/posts/%E5%91%A8%E5%A4%84%E9%99%A4%E4%B8%89%E5%AE%B3%E8%A7%82%E5%90%8E%E6%84%9F/): 小时候读周处的故事，替他不值。看完电影，又想起陈桂林为什么那么怕被人遗忘。含剧透。
 - [《Poor Charlie's Almanack》](https://defiabell.github.io/posts/poor-charlies-almanack/): 《穷查理宝典》
 
 ## 摄影集
