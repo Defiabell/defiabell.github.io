@@ -22,6 +22,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-16](https://defiabell.github.io/frontier/2026-12-16/): 测试时搜索、KV缓存管理与MoE本地推理三篇论文直接服务LLM推理基础设施
 - [风闻 2026-12-15](https://defiabell.github.io/frontier/2026-12-15/): OpenAI 推出 Skydive，让 ChatGPT 通过 GPT-6.1 Terra 模型直接操控 Mac 桌面，计算机控制 Agent 进入消费级产品。
 - [风闻 2026-12-14](https://defiabell.github.io/frontier/2026-12-14/): AI agent破解HDCP 2.x加密，从303款显示器提取密钥，Agent安全能力引发关注
 - [风闻 2026-12-13](https://defiabell.github.io/frontier/2026-12-13/): OpenAI发布GPT-6.3 Astra，同时在数学领域声称证明abc猜想、Schanuel猜想和扩展黎曼假设，HN热度极高
