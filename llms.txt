@@ -22,6 +22,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-21](https://defiabell.github.io/frontier/2026-12-21/): OpenAI 宣称用 AI 证明了 BSD 猜想（Birch-Swinnerton-Dyer），数学界正在核验，影响深远
 - [风闻 2026-12-20](https://defiabell.github.io/frontier/2026-12-20/): Anthropic围绕生物研究的过度内容限制引发HN最高热度讨论，科学自由与AI安全的张力成为本日最大事件
 - [风闻 2026-12-19](https://defiabell.github.io/frontier/2026-12-19/): Gemini Helium 发布，以更少 token 超越前代 Hydrogen，HN 高热讨论；Anthropic 开源 Rattle 语言引发社区关注并暴露 parser bug
 - [风闻 2026-12-18](https://defiabell.github.io/frontier/2026-12-18/): 递归自改进安全性、agent harness 自进化与多目标优化是本期论文主线
