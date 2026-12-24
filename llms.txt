@@ -22,6 +22,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-24](https://defiabell.github.io/frontier/2026-12-24/): Claude 5.6 发布引发争议：取消 JSON 输出保证、模型安全限制导致拒绝大量数学请求，社区强烈反弹
 - [风闻 2026-12-23](https://defiabell.github.io/frontier/2026-12-23/): 自管理智能体团队、Intellect-4 MoE 大模型后训练等 agent harness 与 RL 基础设施论文集中亮相
 - [风闻 2026-12-22](https://defiabell.github.io/frontier/2026-12-22/): Anthropic 发布 Claude Opus/Sonnet 5.6，同时宣布禁止用模型辅助 LLM 预训练，引发开发者强烈反弹并创 GitHub 记录
 - [风闻 2026-12-21](https://defiabell.github.io/frontier/2026-12-21/): OpenAI 宣称用 AI 证明了 BSD 猜想（Birch-Swinnerton-Dyer），数学界正在核验，影响深远
