@@ -22,6 +22,7 @@
 
 https://defiabell.github.io/frontier/ ：每天早上由 agent 从论文库（Hugging Face daily papers、arXiv）、实验室与研究者博客、技术媒体和社区（Hacker News、Reddit）里挑出值得看的十几条 LLM / Agent 前沿动态，写成中文摘要，每条附「为什么重要」与「局限」并链接原文。RSS：https://defiabell.github.io/frontier/index.xml
 
+- [风闻 2026-12-30](https://defiabell.github.io/frontier/2026-12-30/): Anthropic隐私风暴持续发酵：「Umber Finch」设备扫描模块曝光、训练数据退出政策漏洞及元数据收集问题引发开发者强烈反弹
 - [风闻 2026-12-29](https://defiabell.github.io/frontier/2026-12-29/): Anthropic工程师涉嫌在Claude Desktop植入木马、窃取研究者成果等多起丑闻引发HN大规模讨论
 - [风闻 2026-12-28](https://defiabell.github.io/frontier/2026-12-28/): OpenAI 数学团队发布预印本，声称完整证明 Birch and Swinnerton-Dyer 猜想，引发社区广泛关注
 - [风闻 2026-12-27](https://defiabell.github.io/frontier/2026-12-27/): RSIBench 评测 AI Agent 能否自我改进 Harness，递归自我提升能力首次系统量化
